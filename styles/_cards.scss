@@ -1,8 +1,12 @@
+*{
+  font-family:'poppins';
+}
+
 #app {
   display: flex;
-  flex-wrap: wrap;      // pour que les cartes passent à la ligne si elles dépassent la largeur
-  gap: 20px;            // espace entre les cartes
-  justify-content: center; // centrer les cartes
+  flex-wrap: wrap;     
+  gap: 20px;            
+  justify-content: center; 
 }
 
 .recipe-card {
@@ -38,7 +42,7 @@ margin-bottom: 8px;
 
 }
 
-  .badge {
+.badge {
   width: 60px;
   display: inline-block;
 }
